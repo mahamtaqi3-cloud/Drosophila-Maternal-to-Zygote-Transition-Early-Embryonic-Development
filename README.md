@@ -1,4 +1,4 @@
-# Drosophila Maternal to Zygote Transition: Early Embryonic Development*
+# Drosophila Maternal to Zygote Transition: Early Embryonic Development
 
 A Python-based simulation of early embryonic development, exploring how maternal and zygotic mRNA levels change during the maternal-to-zygotic transition (MZT).
 
